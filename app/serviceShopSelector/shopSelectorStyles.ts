@@ -5,7 +5,7 @@ export const GOLD_BG = "#B8892A14";
 
 export const shopSelectorStyles = StyleSheet.create({
 
-    root: { flex: 1, backgroundColor: "#F7F5F2" },
+    root: { flex: 1 },
 
     /* ── SEARCH BAR ── */
     searchBar: {
