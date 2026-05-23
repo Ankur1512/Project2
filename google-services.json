@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "805129868449",
+    "project_id": "barberbookingapp-55d68",
+    "storage_bucket": "barberbookingapp-55d68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805129868449:android:32aac85533f53a3428cce0",
+        "android_client_info": {
+          "package_name": "com.lookbook.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgu9p6ejNisSlOsVAGOeafF7ko_7ZHzQU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

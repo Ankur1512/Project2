@@ -1,0 +1,1 @@
+export const BASE_URL = "https://ah-backend-djja.onrender.com/ah/api/v1"

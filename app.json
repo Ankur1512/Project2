@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "makeMyTrim",
+    "slug": "makeMyTrim",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "makemytrim",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lookbook.app"
+    },
+    "android": {
+      "package": "com.lookbook.app",
+      "googleServicesFile": "./google-services.json"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
